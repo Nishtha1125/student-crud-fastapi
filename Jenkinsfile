@@ -32,7 +32,7 @@ pipeline {
             steps {
                 withCredentials([
                     string(
-                        credentialsId: 'render-deploy-hook',
+                        credentialsId: 'render-practice-hook',
                         variable: 'RENDER_DEPLOY_HOOK'
                     )
                 ]) {
